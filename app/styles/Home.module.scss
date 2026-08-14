@@ -1,0 +1,92 @@
+.header{
+  width: 100%;
+  height: 90dvh;
+  background: url("https://astro-agency-two.vercel.app/_next/image?url=%2Fimg%2Fhero-bg.png&w=3840&q=75") no-repeat center center/cover;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.texts {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+
+  img {
+    width: 300px;
+    margin-top: 200px;
+  }
+
+  h3 {
+    font-weight: 700;
+    font-size: 1.6rem;
+    line-height: 1.4;
+    color: #e5e9f0;
+    margin: 0 0 30px;
+    text-align: center;
+  }
+}
+
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin: 0 0 20px;
+  flex-direction: column;
+  button {
+    font-weight: 500;
+    font-size: 10px;
+    padding: 10px 20px;
+
+    border-radius: 30px;
+    cursor: pointer;
+    border: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    &:first-child {
+      background: #2d7dff;
+      color: #fff;
+
+      &:hover {
+        transform: translateY(-2px);
+      }
+    }
+
+    &:last-child {
+      background: transparent;
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+
+      &:hover {
+        background: rgba(255, 255, 255, 0.08);
+      }
+    }
+  }
+}
+
+.text {
+  text-align: center;
+
+  h6 {
+    font-weight: 600;
+    font-size: 10px;
+    color: #a9b4c9;
+    margin: 0 0 8px;
+  }
+
+  p {
+    margin: 100px;
+    font-weight: 500;
+    font-size: 10px;
+    letter-spacing: 0;
+    text-transform: uppercase;
+    color: #6b7690;
+  }
+}
+

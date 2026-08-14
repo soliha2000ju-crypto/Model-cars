@@ -1,0 +1,203 @@
+$bg: #05070d;
+$card-bg: #0b0f1a;
+$card-border: rgba(255, 255, 255, 0.08);
+$text-primary: #f4f6fb;
+$text-secondary: #8b93a7;
+$text-muted: #5c6478;
+$accent: #3b82f6;
+$accent-soft: rgba(59, 130, 246, 0.35);
+
+.pricing {
+  background: radial-gradient(ellipse at top, #0c1220 0%, $bg 60%);
+  padding: 96px 24px 72px;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: $text-primary;
+}
+
+.header {
+  text-align: center;
+  max-width: 620px;
+  margin: 0 auto 56px;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.25em;
+  color: $text-muted;
+  margin-bottom: 12px;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  margin: 0 0 12px;
+  background: linear-gradient(180deg, #ffffff 0%, #b9c3d9 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.subtitle {
+  font-size: 15px;
+  color: $text-secondary;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1180px;
+  margin: 0 auto;
+
+  @media (max-width: 900px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  background: $card-bg;
+  border: 1px solid $card-border;
+  border-radius: 16px;
+  padding: 28px 28px 24px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+
+  &:hover {
+    border-color: rgba(255, 255, 255, 0.16);
+  }
+}
+
+.cardRecommended {
+  border-color: $accent-soft;
+  box-shadow:
+    0 0 0 1px rgba(59, 130, 246, 0.25),
+    0 0 40px rgba(59, 130, 246, 0.15);
+  background: linear-gradient(180deg, rgba(59, 130, 246, 0.06) 0%, $card-bg 30%);
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.tag {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: $text-muted;
+}
+
+.price {
+  font-size: 15px;
+  font-weight: 700;
+  color: $text-primary;
+}
+
+.priceInline {
+  align-self: flex-end;
+  font-size: 15px;
+  font-weight: 700;
+  color: $text-primary;
+  margin-top: -32px;
+  margin-bottom: 14px;
+}
+
+.badge {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: $accent;
+  background: rgba(59, 130, 246, 0.12);
+  border: 1px solid $accent-soft;
+  border-radius: 20px;
+  padding: 5px 12px;
+}
+
+.cardTitle {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.cardDesc {
+  font-size: 13.5px;
+  color: $text-secondary;
+  margin: 0 0 22px;
+  line-height: 1.5;
+}
+
+.features {
+  list-style: none;
+  margin: 0 0 28px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex: 1;
+
+  li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #dde1ea;
+  }
+}
+
+.checkIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  color: $accent;
+}
+
+.cta {
+  width: 100%;
+  padding: 13px 20px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.03);
+  color: $text-primary;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.07);
+    border-color: rgba(255, 255, 255, 0.2);
+  }
+}
+
+.ctaPrimary {
+  background: $accent;
+  border-color: $accent;
+  box-shadow: 0 0 24px rgba(59, 130, 246, 0.45);
+
+  &:hover {
+    background: #2f6fe0;
+    border-color: #2f6fe0;
+  }
+}
+
+.footnote {
+  text-align: center;
+  font-size: 12.5px;
+  color: $text-muted;
+  margin: 40px auto 0;
+  max-width: 600px;
+}
